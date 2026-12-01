@@ -51,7 +51,7 @@ Discord bot developer and web builder. I ship small, fast, self-contained things
     <td width="50%">
       <h3 align="center">Onheil</h3>
       <p align="center">
-        <a href="https://onheil.fun" title="onheil"><img src="https://onheil.fun/og-logo.png" width="15%"></a>
+        <a href="https://onheil.web.id" title="onheil"><img src="https://onheil.web.id/og-logo.png" width="15%"></a>
         <br><sub>Digital Ecosystem</sub>
       </p>
     </td>
